@@ -37,8 +37,7 @@ Evaluated on the full SQuAD v1.1 validation set (10,570 questions).
 
 ```
 squad-bert-qa/
-├── notebooks/
-│   └── squad_bert_qa.ipynb
+├── squad_bert_qa.ipynb
 ├── requirements.txt
 └── README.md
 ```
